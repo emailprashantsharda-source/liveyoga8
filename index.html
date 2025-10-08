@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>YogaGuru — Live Online Yoga</title>
+  <meta name="description" content="Live online yoga classes from expert instructors. Try a ₹99 trial. Book free trials with your favorite guru." />
+  <meta property="og:title" content="YogaGuru — Live Online Yoga" />
+  <meta property="og:description" content="Live online yoga classes from expert instructors. Try a ₹99 trial." />
+  <meta property="og:image" content="images/preview1.webp" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap" role="banner">
+    <header>
+      <div class="brand"><div class="logo" aria-hidden="true">YG</div>
+        <div><div style="font-weight:700">YogaGuru</div><div style="font-size:12px;color:#6b7280">Live online yoga</div></div></div>
+      <nav><a class="ghost" href="#passes">Choose a Pass</a><a class="ghost" href="#gurus">Gurus</a><button class="btn" id="topTrialBtn" onclick="openCalendlyUrl('https://calendly.com/emailprashantsharda/free-trial-with-aditi-sharma')">Start ₹99 Trial</button></nav>
+    </header>
+  </div>
+
+  <main class="wrap" id="top">
+    <section class="hero" aria-label="Hero section">
+      <div class="hero-left">
+        <h1>Transform your body &amp; mind<br/>with live online yoga</h1>
+        <p>Personalized classes, expert instructors, flexible schedules. Try a ₹99 trial and join a live session today.</p>
+        <div class="hero-ctas"><button class="btn" id="trialBtn" onclick="openCalendlyUrl('https://calendly.com/emailprashantsharda/free-trial-with-aditi-sharma')">Book ₹99 Trial</button><a class="ghost" href="#passes" style="padding:10px 14px">Choose a Pass</a></div>
+        <div class="trust">Trusted by <strong>1,200+</strong> students · Rated <strong>4.9★</strong> · Live classes daily</div>
+      </div>
+      <div class="hero-right"><figure class="hero-img" aria-hidden="true"><img src="images/preview1.webp" alt="Yoga class preview" loading="lazy" /></figure></div>
+    </section>
+
+    <section class="section" id="passes">
+      <h2>Choose Your Pass</h2>
+      <div class="passes" role="list">
+        <div class="card shadow-sm" role="listitem"><h3>Free Trial</h3><div class="price">1 live class free</div><small>1 x 30-min live class · Try any featured guru</small><div style="margin-top:12px"><button class="btn" data-cal="cal_free" data-calurl="https://calendly.com/emailprashantsharda/free-trial-with-aditi-sharma">Get Trial</button></div></div>
+        <div class="card shadow-sm" role="listitem"><h3>7 Days</h3><div class="price">₹350</div><small>Access live classes for 7 days · Best for short goals</small><div style="margin-top:12px"><button class="btn openCheckout" data-plan="7days">Get 7 Day</button></div></div>
+        <div class="card shadow-sm" role="listitem"><h3>30 Days</h3><div class="price">₹999</div><small>Unlimited live classes for 30 days · Most popular</small><div style="margin-top:12px"><button class="btn openCheckout" data-plan="30days">Get 30 Day</button></div></div>
+        <div class="card shadow-sm" role="listitem"><h3>VIP — 1:1 Coaching</h3><div class="price">₹5,000 / month</div><small>Private monthly coaching · Diet plan · Certified senior instructors</small><div style="margin-top:12px"><button class="btn openCheckout" data-plan="vip">Get VIP</button></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="gurus"><h2>Featured Yoga Gurus</h2>
+      <div class="gurus" role="list">
+        <article class="guru" role="listitem"><img src="images/guru1.jpg" alt="Aditi Sharma" loading="lazy" /><h4>Aditi Sharma</h4><p class="muted">Hatha, Pranayama</p><div style="display:flex;gap:8px;justify-content:center"><a class="ghost" href="profile-aditi-sharma.html">View Profile</a><button class="btn" data-calurl="https://calendly.com/emailprashantsharda/free-trial-with-aditi-sharma">Book Trial</button></div></article>
+        <article class="guru" role="listitem"><img src="images/guru2.jpg" alt="Meera Kapoor" loading="lazy" /><h4>Meera Kapoor</h4><p class="muted">Mobility, Yin</p><div style="display:flex;gap:8px;justify-content:center"><a class="ghost" href="profile-meera-kapoor.html">View Profile</a><button class="btn" data-calurl="https://calendly.com/emailprashantsharda/free-trial-with-meera-kapoor">Book Trial</button></div></article>
+        <article class="guru" role="listitem"><img src="images/guru3.jpg" alt="Ravi Iyer" loading="lazy" /><h4>Ravi Iyer</h4><p class="muted">Meditation, Yin</p><div style="display:flex;gap:8px;justify-content:center"><a class="ghost" href="profile-ravi-iyer.html">View Profile</a><button class="btn" data-calurl="https://calendly.com/emailprashantsharda/free-trial-with-ravi-iyer">Book Trial</button></div></article>
+        <article class="guru" role="listitem"><img src="images/guru4.jpg" alt="Vikram Rao" loading="lazy" /><h4>Vikram Rao</h4><p class="muted">Ashtanga, Mantras</p><div style="display:flex;gap:8px;justify-content:center"><a class="ghost" href="profile-vikram-rao.html">View Profile</a><button class="btn" data-calurl="https://calendly.com/emailprashantsharda/free-trial-with-vikram-rao">Book Trial</button></div></article>
+      </div>
+    </section>
+
+    <section class="section"><h2>How It Works</h2><div class="grid3"><div class="iconBox"><div style="font-size:22px;font-weight:700;color:var(--accent)">1</div><div style="font-weight:700;margin:8px 0">Book a trial</div><div class="muted">Pick a guru and time. Confirm in 30 seconds.</div></div><div class="iconBox"><div style="font-size:22px;font-weight:700;color:var(--accent)">2</div><div style="font-weight:700;margin:8px 0">Join live session</div><div class="muted">Zoom link delivered to you & coach.</div></div><div class="iconBox"><div style="font-size:22px;font-weight:700;color:var(--accent)">3</div><div style="font-weight:700;margin:8px 0">Choose your path</div><div class="muted">Upgrade to a 7/30/VIP pass as you progress.</div></div></div></section>
+
+    <section class="section"><h2>What Members Say</h2><div class="testi"><div class="testi-card"><strong>Priya S.</strong><p class="muted">“After 30 days my back pain reduced and I sleep better. Aditi is a gem.”</p></div><div class="testi-card"><strong>Arjun M.</strong><p class="muted">“Great structure. Live sessions feel personal even in a group.”</p></div><div class="testi-card"><strong>Shreya P.</strong><p class="muted">“VIP coaching is worth every rupee — tailored and focused.”</p></div></div></section>
+
+    <section class="section"><h2>FAQ</h2><div style="display:grid;gap:10px"><div><strong>How long is the free trial?</strong><div class="muted">One 30-min live session with any featured guru.</div></div><div><strong>Can I switch instructors?</strong><div class="muted">Yes — switch anytime between classes.</div></div><div><strong>How will I join a session?</strong><div class="muted">You’ll receive a Zoom link on booking + calendar invite.</div></div></div></section>
+  </main>
+
+  <footer class="wrap center"><div>© <strong>YogaGuru</strong> — Live Online Yoga • Made for your wellbeing</div><div style="margin-top:10px">Privacy • Terms • Support</div></footer>
+
+  <script src="site.js"></script>
+</body>
+</html>
